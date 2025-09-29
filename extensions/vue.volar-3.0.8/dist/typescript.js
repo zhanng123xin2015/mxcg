@@ -1,0 +1,1 @@
+module.exports = require("c:/Users/25381/AppData/Local/Programs/Qoder/resources/app/extensions/node_modules/typescript/lib/typescript.js");

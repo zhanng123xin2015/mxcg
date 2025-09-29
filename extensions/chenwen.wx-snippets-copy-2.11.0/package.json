@@ -1,0 +1,48 @@
+{
+	"name": "wx-snippets-copy",
+	"displayName": "WX Snippets",
+	"description": "Snippets for WeChat MiniProgram（从微信开发者工具移植过来的）",
+	"version": "2.11.0",
+	"publisher": "chenwen",
+	"engines": {
+		"vscode": "^1.28.0"
+	},
+	"categories": [
+		"Snippets"
+	],
+	"contributes": {
+		"snippets": [
+			{
+				"language": "javascript",
+				"path": "./snippets/snippets.js.json"
+			},
+			{
+				"language": "typescript",
+				"path": "./snippets/snippets.ts.json"
+			},
+			{
+				"language": "json",
+				"path": "./snippets/snippets.json.json"
+			}
+		]
+	},
+	"activationEvents": [
+		"onLanguage:javascript"
+	],
+	"icon": "logo@2x.png",
+	"main": "main.js",
+	"__metadata": {
+		"id": "2dfb836c-6021-474f-bc1f-fde9fcd89a8f",
+		"publisherId": "b67567d4-acf2-4e70-8068-3ab5a7321c2e",
+		"publisherDisplayName": "chenwen",
+		"targetPlatform": "undefined",
+		"isApplicationScoped": false,
+		"isPreReleaseVersion": false,
+		"hasPreReleaseVersion": false,
+		"installedTimestamp": 1744415666309,
+		"pinned": false,
+		"preRelease": false,
+		"source": "gallery",
+		"size": 796612
+	}
+}
